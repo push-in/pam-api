@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-api",
     "description": "Compatibility package for pushinbr/pam-http.",
+    "homepage": "https://pamphp.com/packages/http/",
+    "support": {
+        "docs": "https://pamphp.com/packages/http/"
+    },
     "type": "metapackage",
     "abandoned": "pushinbr/pam-http",
     "license": "Apache-2.0",

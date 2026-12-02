@@ -14,7 +14,7 @@ This name stays installable so older Composer projects keep resolving. Do not us
 [![Replacement](https://img.shields.io/badge/replacement-pushinbr/pam--http-f53003)](https://packagist.org/packages/pushinbr/pam-http)
 ![Status](https://img.shields.io/badge/status-migration%20only-e3a008)
 
-[Use instead](#install) · [Migrate](#migrate) · [Support policy](#support-policy) · [PAM HTTP](https://github.com/push-in/pam-http)
+[Documentation](https://pamphp.com/packages/http/) · [Use instead](#install) · [Migrate](#migrate) · [Support policy](#support-policy) · [PAM HTTP](https://github.com/push-in/pam-http)
 
 </div>
 
@@ -71,6 +71,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository only keep
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-api/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-api/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache-2.0</a> · Made in Brazil by Pushin</sub></p>
